@@ -1,0 +1,39 @@
+:root {color-scheme: light;}
+.stApp {background: #F1F5F9;}
+[data-testid="stMainBlockContainer"] {max-width: 1050px; padding-top: 2rem; padding-bottom: 2rem;}
+[data-testid="stSidebar"] {background: #0F172A; border-right: 1px solid #1e293b;}
+[data-testid="stSidebar"] * {color: #F1F5F9;}
+[data-testid="stSidebar"] .stButton button {background: #172339; border: 1px solid #334155; text-align: left; border-radius: 10px;}
+[data-testid="stSidebar"] .stButton button:hover {background: #253653; border-color: #06B6D4;}
+[data-testid="stSidebar"] .stButton[kind="primary"] button, [data-testid="stSidebar"] button[kind="primary"] {background: #2563EB; border-color: #2563EB;}
+[data-testid="stSidebar"] hr {border-color: #334155;}
+.brand {display:flex; align-items:center; gap:12px; margin:0 0 28px;}
+.brand img {width:46px; height:46px;}
+.brand strong {font-size:1.25rem; letter-spacing:-.6px; color:white;}
+.brand small {display:block; color:#94a3b8!important; font-size:.8rem; margin-top:3px;}
+.eyebrow {color:#2563EB; font-size:.8rem; font-weight:700; letter-spacing:2px; margin-bottom:12px;}
+.topbar {display:flex; justify-content:space-between; align-items:center; padding-bottom:20px; border-bottom:1px solid #dbe3ee; margin-bottom:36px; gap:12px;}
+.topbar strong {font-size:1.05rem;}
+.badge {font-size:.8rem; background:#e0f2fe; color:#075985; padding:7px 12px; border-radius:30px; white-space:nowrap;}
+.hero {text-align:center; padding:24px 12px 30px;}
+.hero img {width:76px; height:76px; box-shadow:0 12px 35px #2563eb26; border-radius:22px; margin-bottom:22px;}
+.hero h1 {font-size:clamp(2rem, 5vw, 3.1rem); letter-spacing:-1.7px; line-height:1.15; color:#0F172A; margin:0 0 16px; padding:0;}
+.hero h1 span {color:#2563EB;}
+.hero p {color:#64748b; max-width:560px; margin:auto; font-size:1.05rem; line-height:1.7;}
+.section-label {font-size:.8rem; font-weight:700; color:#64748b; letter-spacing:1.3px; margin:12px 0;}
+.stButton button {border-radius:12px; min-height:48px; transition:background .15s;}
+[data-testid="stMain"] .stButton button {background:white; border:1px solid #dbe3ee; padding:16px; text-align:left; justify-content:flex-start; height:100%;}
+[data-testid="stMain"] .stButton button:hover {border-color:#2563EB; background:#eff6ff; color:#2563EB;}
+[data-testid="stChatMessage"] {border-radius:16px; background:#fff; border:1px solid #e2e8f0; padding:22px; margin:16px 0;}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {background:#eff6ff; border-color:#bfdbfe; margin-left:8%;}
+[data-testid="stChatMessage"] p, [data-testid="stChatMessage"] li {line-height:1.75;}
+[data-testid="stChatInput"] {border-radius:16px; border:1px solid #cbd5e1; box-shadow:0 4px 18px #0f172a08;}
+[data-testid="stBottom"] > div {background:#F1F5F9;}
+.footnote {font-size:.8rem; color:#64748b; text-align:center; margin:24px 0 8px;}
+.sidebar-note {font-size:.8rem; color:#94a3b8!important; line-height:1.6; margin-top:20px;}
+@media (max-width:640px) {
+ [data-testid="stMainBlockContainer"] {padding-top:1rem; padding-left:1rem; padding-right:1rem;}
+ .topbar {margin-bottom:16px;} .hero {padding-top:12px;}
+ [data-testid="stChatMessage"] {padding:14px;}
+ [data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {margin-left:3%;}
+}
